@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sales Forecasting Project Showcase</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+      background-size: 300% 300%;
+      animation: gradientShift 12s ease infinite;
+      color: #f5f5f5;
+      min-height: 100vh;
+      padding: 40px 20px 80px;
+    }
+
+    @keyframes gradientShift {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    header {
+      text-align: center;
+      font-size: 2.8rem;
+      font-weight: 700;
+      color: #fff;
+      margin-bottom: 40px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      background: rgba(255, 255, 255, 0.05);
+      padding: 25px;
+      border-radius: 18px;
+      box-shadow: 0 8px 20px rgba(0, 212, 255, 0.3);
+      backdrop-filter: blur(10px);
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 0 auto;
+      background: rgba(255, 255, 255, 0.08);
+      border-radius: 20px;
+      padding: 40px 50px;
+      box-shadow: 0 0 25px rgba(0, 212, 255, 0.2);
+      backdrop-filter: blur(20px);
+    }
+
+    section {
+      margin-bottom: 50px;
+      background: rgba(255, 255, 255, 0.05);
+      border-radius: 15px;
+      padding: 25px 30px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    section:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 0 25px rgba(0, 212, 255, 0.4);
+    }
+
+    h2 {
+      color: #00d4ff;
+      border-left: 6px solid #ffcc00;
+      padding-left: 15px;
+      margin-bottom: 15px;
+      font-size: 1.7rem;
+      text-shadow: 0 0 8px #00d4ff;
+    }
+
+    p {
+      color: #e0e0e0;
+      font-size: 1rem;
+      line-height: 1.7;
+    }
+
+    ul {
+      list-style: none;
+      margin-top: 15px;
+      padding-left: 15px;
+    }
+
+    li {
+      margin: 10px 0;
+    }
+
+    a {
+      display: inline-block;
+      color: #00d4ff;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 1.05rem;
+      transition: 0.3s;
+      padding: 8px 16px;
+      border: 2px solid transparent;
+      border-radius: 10px;
+    }
+
+    a:hover {
+      color: #ffcc00;
+      background: rgba(0, 212, 255, 0.1);
+      border: 2px solid #00d4ff;
+      text-shadow: 0 0 8px #ffcc00;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 50px;
+      color: #aaa;
+      font-size: 0.95rem;
+    }
+
+    footer span {
+      color: #00d4ff;
+      font-weight: 600;
+    }
+
+    @media (max-width: 768px) {
+      .container { padding: 25px; }
+      header { font-size: 2rem; }
+      h2 { font-size: 1.4rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>📊 Sales Forecasting & Predictive Analytics Showcase</header>
+
+  <div class="container">
+
+    <!-- Project Overview -->
+    <section>
+      <h2>🧠 Project Overview</h2>
+      <p>
+        This project focuses on forecasting sales using <b>AR</b>, <b>ARMA</b>, <b>ARIMA</b>, and <b>SARIMA</b> models.
+        It includes complete data preprocessing, model evaluation, and visual analytics using <b>Tableau</b> and <b>Power BI</b>.
+      </p>
+    </section>
+
+    <!-- Colab -->
+    <section>
+      <h2>💻 Google Colab Notebook</h2>
+      <p>Explore the full Colab project with code and analysis:</p>
+      <ul>
+        <li>
+          <a href="https://colab.research.google.com/drive/1AeW3-7nUoP7OKlkXrye1Pa0NLaUz5GpE?usp=sharing" target="_blank">
+            🔗 Open Colab Notebook
+          </a>
+        </li>
+      </ul>
+    </section>
+
+    <!-- Tableau -->
+    <section>
+      <h2>📈 Tableau Visualizations (Single Shop)</h2>
+      <p>Interactive dashboards created for model comparison:</p>
+      <ul>
+        <li><a href="https://public.tableau.com/app/profile/vatchavayi.srimanna.naga.sakhi/viz/sakk/Sheet2?publish=yes" target="_blank">📊 Bar Graph Visualization</a></li>
+        <li><a href="https://public.tableau.com/app/profile/vatchavayi.srimanna.naga.sakhi/viz/sakv/Sheet1?publish=yes" target="_blank">📦 Box-Whisker Plot Visualization</a></li>
+        <li><a href="https://public.tableau.com/app/profile/vatchavayi.srimanna.naga.sakhi/viz/sak_17614149742910/Sheet3" target="_blank">📈 Line Graph Visualization</a></li>
+      </ul>
+    </section>
+
+    <!-- Power BI -->
+    <section>
+      <h2>📊 Power BI Dashboard (Multiple Shops)</h2>
+      <p>
+        Download or view the Power BI dashboard summarizing multiple shop performance:
+      </p>
+      <ul>
+        <li>
+          <a href="https://drive.google.com/file/d/14KCp78HZHxP3HJsvPX96ea7oAaBSShJU/view?usp=sharing" target="_blank">
+            📘 View Power BI Report (PDF)
+          </a>
+        </li>
+      </ul>
+    </section>
+
+    <!-- Presentation -->
+    <section>
+      <h2>🎤 Project Presentation (PPT)</h2>
+      <p>Access the final presentation used for project demonstration:</p>
+      <ul>
+        <li>
+          <a href="https://docs.google.com/presentation/d/1bZEGCDNxsL2laQsOsTxLM7YfUljrdkFy/edit?usp=sharing&ouid=113555448480932108975&rtpof=true&sd=true" target="_blank">
+            🖥️ View / Download PPT Presentation
+          </a>
+        </li>
+      </ul>
+    </section>
+
+  </div>
+
+  <footer>✨ Created by <span>Your Name</span> | Data Science Portfolio © 2025</footer>
+
+</body>
+</html>
